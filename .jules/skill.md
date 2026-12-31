@@ -116,9 +116,6 @@ The generic Desktop rule above governs the companion hub (Flutter); the browser 
 - Respect extension stores: install only from files or URLs the owner provides and from AMO's public API; no scraping stores, no bypassing store or signing controls.
 - Mozilla and Google trademarks and logos stay out of the app name and icon.
 
-## Workflow
-
-Commit per step; one PR per run. Each run resumes at the first incomplete step in `STATUS.md`.
 
 0. **Intake.** Read the repo and `STATUS.md`. Identify each source folder: what app it is, language, build system, license, size.
 1. **Baseline.** Move sources to `legacy/`, write `features.md` and the performance baseline.
